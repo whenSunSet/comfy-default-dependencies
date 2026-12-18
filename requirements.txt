@@ -1,0 +1,8 @@
+Pillow
+insightface
+numpy
+onnxruntime
+opencv-python
+protobuf==7.34.0
+scikit-learn
+torch
